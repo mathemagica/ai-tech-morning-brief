@@ -60,6 +60,44 @@ Link material factual claims directly to supporting pages, not search results.
 Clearly label inferences and uncertainty; do not call a marketing assertion a
 confirmed outcome. Older context belongs only when needed to explain a new change.
 
+### Source Integrity
+
+- Cite primary documents for laws, bills, rules, memos, filings and court
+  decisions (the official text on the issuer's site), and check secondary
+  summaries of them against that text before repeating what they require.
+- For news, cite established outlets with editorial standards and bylines: wire
+  services, major national and regional publications and recognized trade press.
+  Cite the reporting outlet rather than a syndicated copy when it can be read,
+  and name the wire service when a local site carries its story.
+- Treat content farms, AI-generated news sites, SEO aggregators and unknown blogs
+  as leads only. Follow them to the original; never cite them as the source.
+- Corroborate specifics (numbers, votes, legal requirements, dates, quotes) found
+  in a single secondary source against the primary text or a second independent
+  established outlet. Otherwise leave them out or label them unconfirmed.
+
+### Access Barriers
+
+When a primary source cannot be fetched (a video page, social post, paywall,
+403 or bot check), do not give up or substitute an unofficial copy such as a
+third-party transcript, mirror or repost. First try another route the host and
+user already support, such as a browser tool available in the session, without
+evading paywalls, bot checks or blocks. If it still cannot be read, say so near
+the top of the brief, name what could not be read, and ask the user for help
+(for example, to open it or share the text). In an unattended run, flag the gap
+and carry on rather than waiting or filling it in.
+
+### Commentary From Named People
+
+Podcast, talk, newsletter and social commentary is opinion, not evidence. Use it
+when it adds a stated reason behind a move, a disagreement, a prediction or a
+policy position, and weave it into the related item rather than a long separate
+section. Attribute it to the named speaker with the episode or post link and
+date, check quotes against the original recording, the platform's or show's own
+transcript or show notes, and note material incentives in a few words
+(investments, portfolio companies, employer, government or political role).
+Quote only short phrases and summarize the rest. If a post or transcript cannot
+be read, never reconstruct or guess what someone said.
+
 ## Select For Decisions
 
 Prefer capability, cost, compatibility, security or governance changes; practical

@@ -67,7 +67,10 @@ automatically.
 The [source guide](skills/ai-tech-morning-brief/references/sources.md) explains the
 standing pool and evidence limits. Named authors are sources to discover from,
 not daily featured guests. Primary announcements establish what was announced;
-they do not independently prove performance, adoption or safety.
+they do not independently prove performance, adoption or safety. News is cited
+from established outlets and official records; single-source specifics are
+corroborated or left out, and an unreadable source is disclosed rather than
+replaced with an unofficial copy.
 
 ## Recurring Briefs
 
