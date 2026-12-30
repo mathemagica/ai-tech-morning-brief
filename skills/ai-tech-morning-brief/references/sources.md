@@ -2,7 +2,8 @@
 
 A discovery pool, not an endorsement, complete reading list or daily quota.
 Follow current material to its original evidence. The additions below were checked
-against public source pages on November 21, 2026; recheck dates and claims at use.
+against public source pages on November 21, 2026 (news, podcast and policy-voice
+additions on December 30, 2026); recheck dates and claims at use.
 Access to a landing page is not evidence that every linked article was read.
 
 ## Product, Engineering And Open Ecosystems
@@ -46,6 +47,21 @@ Access to a landing page is not evidence that every linked article was read.
   guidance. Changes matter when they affect real user access or product decisions,
   not merely as another compliance headline.
 
+## News And Primary Records
+
+- Wire services and national reporting (for example AP, Reuters, Bloomberg, The
+  New York Times, The Wall Street Journal, The Washington Post, NPR, Politico,
+  CNBC) and recognized trade press (for example FedScoop, Nextgov, Federal News
+  Network, BleepingComputer, The Record, Ars Technica, The Verge, TechCrunch).
+  Follow paywalled stories only as far as they can be read; do not bypass them.
+- Official records: [Congress.gov](https://www.congress.gov/) bill text and
+  status, the [Federal Register](https://www.federalregister.gov/), agency and
+  White House publications, court dockets, regulator releases and their non-US
+  equivalents. Distinguish enacted law, proposed rules, guidance and press
+  statements.
+- Law-firm client alerts and policy-shop summaries help interpret a law or rule,
+  but check them against the official text before relying on a detail.
+
 ## Practitioner Voices And User Experience
 
 Retain a varied pool. Voices may inform synthesis without being named in output.
@@ -70,6 +86,13 @@ Do not assume a source's current employer, title or availability from old notes.
 - Benedict Evans, Ben Thompson / Stratechery, Sarah Guo / Conviction, Elad Gil,
   a16z, YC, Sequoia, Greylock, Bessemer, Index and Lightspeed: market structures and
   investor theses. Identify promotional/financial incentives; funding is not demand.
+- Podcasts and talks, as commentary rather than evidence: No Priors (Sarah Guo,
+  Elad Gil), All-In, Pivot (Kara Swisher, Scott Galloway), Complex Systems
+  (Patrick McKenzie), Latent Space and similar shows with a recent, relevant
+  episode. Use the show's own episode page, video, transcript or show notes.
+- AI policy and governance voices, such as Helen Toner
+  ([Rising Tide](https://helentoner.substack.com/)) and her talks and podcast
+  appearances. Separate a stated policy position from a factual claim.
 - Public Hacker News / Show HN, Lobsters, GitHub issues/discussions, Hugging Face
   community posts, Product Hunt comments, and relevant Reddit communities
   (LocalLLaMA, MachineLearning, SaaS, startups, ClaudeAI, OpenAI, ChatGPTCoding).
